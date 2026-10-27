@@ -9,3 +9,5 @@ flatpak run com.rtosta.zapzap &
 
 ~/.config/mango/scripts/ocultarScratchpad.sh -a bitwarden &
 ~/.config/mango/scripts/ocultarScratchpad.sh -a superproductivity &
+
+sleep 1 && ~/.local/state/noctalia/dpscripts/forzarThememode.sh &
